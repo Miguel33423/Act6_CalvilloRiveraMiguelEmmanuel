@@ -1,0 +1,317 @@
+h2 {
+    color: #1C75BC;
+}
+
+
+article h2 #inicio{
+    align-items: center;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0B2545;
+    
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+#separador {
+    margin-left: auto;
+}
+
+nav ul li {
+    margin: 0 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    display: block;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    border: 1px solid #1C75BC;
+    border-radius: 5px;
+    background-color: #1C75BC;
+}
+
+
+
+.aprende {
+    text-decoration: none; 
+    display: inline-block; 
+    padding: 15px 30px; 
+    border-radius: 8px; 
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px; 
+    background-color: #1C75BC; 
+    color: #FFFFFF;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+
+#informacion {
+    border: 2px solid #1C75BC;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    border: 2px solid #1C75BC;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th {
+    background-color: #F8F9FA;
+    color: #0B2545;
+}
+
+
+.galeriaSuperpuesta {
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    gap: 20px; 
+}
+
+.galeriaSuperpuesta img {
+    width: 300px;
+    height: auto;
+    margin-left: 0; 
+    border: 5px solid #FFFFFF;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    
+}
+
+
+article:first-of-type {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center; 
+}
+
+
+
+
+.cursosLista {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 30px; 
+    padding: 20px 0;
+    margin: 30px auto;
+    max-width: 1200px; 
+} 
+
+.curso {
+    flex: 1 1 300px; 
+    max-width: 350px;
+    border: 2px solid #1C75BC;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    transition: transform 0.3s ease; 
+}
+
+
+.curso h3 {
+    color: #0B2545; 
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #1C75BC;
+}
+
+.curso ul {
+    list-style: none;
+    padding: 0;
+    text-align: left; 
+    margin: 15px 0;
+}
+
+.curso ul li {
+    padding: 5px 0;
+    border-bottom: 1px dotted #ccc;
+    color: #0B2545;
+}
+
+.curso input[type="submit"] {
+    display: inline-block;
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 15px;
+    cursor: pointer;
+    border: none;
+    background-color: #1C75BC; 
+    color: #FFFFFF;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.curso input[type="submit"]:hover {
+    background-color: #0B2545;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.video {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.video h3 {
+    color: #0B2545;
+    margin-bottom: 20px;
+}
+
+
+.registro {
+    max-width: 450px;
+    margin: 50px auto 20px auto; 
+    padding: 30px;
+    border: 2px solid #1C75BC;
+    border-radius: 15px; 
+    background-color: #FFFFFF;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+}
+
+.registro h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0B2545; 
+}
+
+.forma {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.forma label {
+    font-weight: bold;
+    color: #0B2545;
+    margin-bottom: 5px;
+}
+
+.forma input[type="text"],
+.forma input[type="email"],
+.forma input[type="password"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+.registro input[type="button"] {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    background-color: #1C75BC; 
+    color: #FFFFFF;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.registro input[type="button"]:hover {
+    background-color: #0B2545;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3);
+}
+
+.intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 30px auto 40px auto;
+    padding: 0 20px;
+}
+
+.ReseñasLista {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 30px; 
+    padding: 20px 0;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+.Reseñas {
+    flex: 1 1 300px; 
+    max-width: 350px;
+    border: 1px solid #ccc; 
+    padding: 25px;
+    border-radius: 10px;
+    background-color: #f9f9f9; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: box-shadow 0.3s ease; 
+}
+
+.Reseñas:hover {
+    box-shadow: 0 6px 15px rgba(188, 28, 188, 0.3); 
+}
+
+.Reseñas h3 {
+    color: #1C75BC; 
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.Reseñas p {
+    font-style: italic;
+    color: #0B2545;
+    margin-bottom: 15px;
+}
+
+.avatar {
+    border-radius: 20%; 
+    border: 3px solid #1C75BC;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+footer{
+    text-align: center;
+}
